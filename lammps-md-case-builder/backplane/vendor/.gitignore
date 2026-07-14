@@ -1,0 +1,14 @@
+# vendor/ — 已内置官方 LAMMPS 源码, 允许纳入版本控制
+* 
+!.gitignore
+!README.md
+!**/CURATED_*
+# 内置官方源码 (算法背板, 需保留)
+!lammps-official/
+!lammps-official/**
+# 排除大二进制/构建产物
+lammps-official/**/*.o
+lammps-official/**/*.so
+lammps-official/**/*.a
+lammps-official/build/
+lammps-official/potentials/

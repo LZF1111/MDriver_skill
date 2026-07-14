@@ -1,0 +1,7 @@
+# 官方源码背板体量大，不入 git；完整包通过 GitHub Release 分发
+lammps-md-case-builder/backplane/vendor/lammps-official/
+
+# 构建产物
+*.o
+*.so
+*.a
